@@ -88,6 +88,15 @@ I'm a Computer Engineer working across **Full-Stack Web Development**, **backend
 
 ---
 
+## GitHub Overview
+
+<p align="left">
+  <img src="https://github-readme-stats.shion.dev/api?username=alwaleed-abu-taleb&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="Alwaleed Abu Taleb GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=alwaleed-abu-taleb&layout=compact&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="Alwaleed Abu Taleb Top Languages" height="165" />
+</p>
+
+---
+
 ## Connect
 
 - **LinkedIn:** [linkedin.com/in/alwaleedabutaleb-eng](https://www.linkedin.com/in/alwaleedabutaleb-eng)
